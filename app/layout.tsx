@@ -51,6 +51,8 @@ export default function RootLayout({
             ></script>
             {/* Load Ko-fi script */}
             {/* <KofiWidget /> */}
+            {/* Meta Google AdSense */}
+            <meta name="google-adsense-account" content="ca-pub-4018133747045428"></meta>
           </>
         )}
       </head>
