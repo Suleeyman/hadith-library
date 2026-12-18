@@ -53,6 +53,8 @@ export default function RootLayout({
             {/* <KofiWidget /> */}
             {/* Meta Google AdSense */}
             <meta name="google-adsense-account" content="ca-pub-4018133747045428"></meta>
+            {/* Script Google Automatic Ad Position */}
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4018133747045428" crossOrigin="anonymous"></script>
           </>
         )}
       </head>
